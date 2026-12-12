@@ -1,6 +1,6 @@
 # PromeRotation 本地化词库 / Localization Catalogs
 
-[简体中文](#简体中文) | [English](#english)
+[简体中文](#简体中文) | [English](#english) | [日本語](../docs/loc/README.ja.md) · [Français](../docs/loc/README.fr.md) · [Deutsch](../docs/loc/README.de.md) · [한국어](../docs/loc/README.ko.md)
 
 ---
 
